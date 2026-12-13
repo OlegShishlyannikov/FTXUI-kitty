@@ -1,14 +1,14 @@
 // Copyright 2022 Arthur Sonzogni. All rights reserved.
 // Use of this source code is governed by the MIT license that can be found in
 // the LICENSE file.
-#include <ftxui/component/component_options.hpp>  // for ButtonOption
-#include <ftxui/component/mouse.hpp>              // for ftxui
+#include <ftxui-kitty/component/component_options.hpp>  // for ButtonOption
+#include <ftxui-kitty/component/mouse.hpp>              // for ftxui
 #include <functional>                             // for function
 #include <memory>                                 // for allocator, shared_ptr
 
-#include "ftxui/component/app.hpp"  // for App, Component
-#include "ftxui/component/component.hpp"  // for Button, operator|=, Renderer, Vertical, Modal
-#include "ftxui/dom/elements.hpp"  // for operator|, separator, text, size, Element, vbox, border, GREATER_THAN, WIDTH, center, HEIGHT
+#include "ftxui-kitty/component/app.hpp"  // for App, Component
+#include "ftxui-kitty/component/component.hpp"  // for Button, operator|=, Renderer, Vertical, Modal
+#include "ftxui-kitty/dom/elements.hpp"  // for operator|, separator, text, size, Element, vbox, border, GREATER_THAN, WIDTH, center, HEIGHT
 
 using namespace ftxui;
 

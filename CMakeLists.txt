@@ -28,7 +28,7 @@ if (FTXUI_BUILD_MODULES)
 else()
   cmake_minimum_required(VERSION 3.12)
 endif()
-project(ftxui
+project(ftxui-kitty
   LANGUAGES CXX
   VERSION 6.2.0
   DESCRIPTION "C++ Functional Terminal User Interface."
@@ -39,135 +39,137 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 include(cmake/ftxui_message.cmake)
 
 add_library(screen
-  include/ftxui/screen/box.hpp
-  include/ftxui/screen/cell.hpp
-  include/ftxui/screen/color.hpp
-  include/ftxui/screen/color_info.hpp
-  include/ftxui/screen/image.hpp
-  include/ftxui/screen/pixel.hpp
-  include/ftxui/screen/screen.hpp
-  include/ftxui/screen/string.hpp
-  include/ftxui/screen/surface.hpp
-  include/ftxui/util/export.hpp
-  src/ftxui/screen/box.cpp
-  src/ftxui/screen/color.cpp
-  src/ftxui/screen/color_info.cpp
-  src/ftxui/screen/surface.cpp
-  src/ftxui/screen/screen.cpp
-  src/ftxui/screen/string.cpp
-  src/ftxui/screen/terminal.cpp
-  src/ftxui/screen/util.hpp
+  include/ftxui-kitty/screen/box.hpp
+  include/ftxui-kitty/screen/cell.hpp
+  include/ftxui-kitty/screen/color.hpp
+  include/ftxui-kitty/screen/color_info.hpp
+  include/ftxui-kitty/screen/image.hpp
+  include/ftxui-kitty/screen/pixel.hpp
+  include/ftxui-kitty/screen/screen.hpp
+  include/ftxui-kitty/screen/string.hpp
+  include/ftxui-kitty/screen/surface.hpp
+  include/ftxui-kitty/util/export.hpp
+  src/ftxui-kitty/screen/box.cpp
+  src/ftxui-kitty/screen/color.cpp
+  src/ftxui-kitty/screen/color_info.cpp
+  src/ftxui-kitty/screen/surface.cpp
+  src/ftxui-kitty/screen/screen.cpp
+  src/ftxui-kitty/screen/string.cpp
+  src/ftxui-kitty/screen/terminal.cpp
+  src/ftxui-kitty/screen/util.hpp
 )
 
 add_library(dom
-  include/ftxui/dom/canvas.hpp
-  include/ftxui/dom/direction.hpp
-  include/ftxui/dom/elements.hpp
-  include/ftxui/dom/flexbox_config.hpp
-  include/ftxui/dom/node.hpp
-  include/ftxui/dom/requirement.hpp
-  include/ftxui/dom/selection.hpp
-  include/ftxui/dom/take_any_args.hpp
-  include/ftxui/util/export.hpp
-  src/ftxui/dom/automerge.cpp
-  src/ftxui/dom/selection_style.cpp
-  src/ftxui/dom/blink.cpp
-  src/ftxui/dom/bold.cpp
-  src/ftxui/dom/border.cpp
-  src/ftxui/dom/box_helper.cpp
-  src/ftxui/dom/box_helper.hpp
-  src/ftxui/dom/canvas.cpp
-  src/ftxui/dom/clear_under.cpp
-  src/ftxui/dom/color.cpp
-  src/ftxui/dom/composite_decorator.cpp
-  src/ftxui/dom/dbox.cpp
-  src/ftxui/dom/dim.cpp
-  src/ftxui/dom/flex.cpp
-  src/ftxui/dom/flexbox.cpp
-  src/ftxui/dom/flexbox_config.cpp
-  src/ftxui/dom/flexbox_helper.cpp
-  src/ftxui/dom/flexbox_helper.hpp
-  src/ftxui/dom/focus.cpp
-  src/ftxui/dom/frame.cpp
-  src/ftxui/dom/gauge.cpp
-  src/ftxui/dom/graph.cpp
-  src/ftxui/dom/gridbox.cpp
-  src/ftxui/dom/hbox.cpp
-  src/ftxui/dom/hyperlink.cpp
-  src/ftxui/dom/inverted.cpp
-  src/ftxui/dom/italic.cpp
-  src/ftxui/dom/linear_gradient.cpp
-  src/ftxui/dom/node.cpp
-  src/ftxui/dom/node_decorator.cpp
-  src/ftxui/dom/paragraph.cpp
-  src/ftxui/dom/reflect.cpp
-  src/ftxui/dom/scroll_indicator.cpp
-  src/ftxui/dom/selection.cpp
-  src/ftxui/dom/separator.cpp
-  src/ftxui/dom/size.cpp
-  src/ftxui/dom/spinner.cpp
-  src/ftxui/dom/strikethrough.cpp
-  src/ftxui/dom/table.cpp
-  src/ftxui/dom/text.cpp
-  src/ftxui/dom/underlined.cpp
-  src/ftxui/dom/underlined_double.cpp
-  src/ftxui/dom/util.cpp
-  src/ftxui/dom/vbox.cpp
+  include/ftxui-kitty/dom/canvas.hpp
+  include/ftxui-kitty/dom/direction.hpp
+  include/ftxui-kitty/dom/elements.hpp
+  include/ftxui-kitty/dom/flexbox_config.hpp
+  include/ftxui-kitty/dom/graphics.hpp
+  include/ftxui-kitty/dom/node.hpp
+  include/ftxui-kitty/dom/requirement.hpp
+  include/ftxui-kitty/dom/selection.hpp
+  include/ftxui-kitty/dom/take_any_args.hpp
+  include/ftxui-kitty/util/export.hpp
+  src/ftxui-kitty/dom/automerge.cpp
+  src/ftxui-kitty/dom/selection_style.cpp
+  src/ftxui-kitty/dom/blink.cpp
+  src/ftxui-kitty/dom/bold.cpp
+  src/ftxui-kitty/dom/border.cpp
+  src/ftxui-kitty/dom/box_helper.cpp
+  src/ftxui-kitty/dom/box_helper.hpp
+  src/ftxui-kitty/dom/canvas.cpp
+  src/ftxui-kitty/dom/clear_under.cpp
+  src/ftxui-kitty/dom/color.cpp
+  src/ftxui-kitty/dom/composite_decorator.cpp
+  src/ftxui-kitty/dom/dbox.cpp
+  src/ftxui-kitty/dom/dim.cpp
+  src/ftxui-kitty/dom/flex.cpp
+  src/ftxui-kitty/dom/flexbox.cpp
+  src/ftxui-kitty/dom/flexbox_config.cpp
+  src/ftxui-kitty/dom/flexbox_helper.cpp
+  src/ftxui-kitty/dom/flexbox_helper.hpp
+  src/ftxui-kitty/dom/focus.cpp
+  src/ftxui-kitty/dom/frame.cpp
+  src/ftxui-kitty/dom/gauge.cpp
+  src/ftxui-kitty/dom/graph.cpp
+  src/ftxui-kitty/dom/graphics.cpp
+  src/ftxui-kitty/dom/gridbox.cpp
+  src/ftxui-kitty/dom/hbox.cpp
+  src/ftxui-kitty/dom/hyperlink.cpp
+  src/ftxui-kitty/dom/inverted.cpp
+  src/ftxui-kitty/dom/italic.cpp
+  src/ftxui-kitty/dom/linear_gradient.cpp
+  src/ftxui-kitty/dom/node.cpp
+  src/ftxui-kitty/dom/node_decorator.cpp
+  src/ftxui-kitty/dom/paragraph.cpp
+  src/ftxui-kitty/dom/reflect.cpp
+  src/ftxui-kitty/dom/scroll_indicator.cpp
+  src/ftxui-kitty/dom/selection.cpp
+  src/ftxui-kitty/dom/separator.cpp
+  src/ftxui-kitty/dom/size.cpp
+  src/ftxui-kitty/dom/spinner.cpp
+  src/ftxui-kitty/dom/strikethrough.cpp
+  src/ftxui-kitty/dom/table.cpp
+  src/ftxui-kitty/dom/text.cpp
+  src/ftxui-kitty/dom/underlined.cpp
+  src/ftxui-kitty/dom/underlined_double.cpp
+  src/ftxui-kitty/dom/util.cpp
+  src/ftxui-kitty/dom/vbox.cpp
 )
 
 add_library(component
-  include/ftxui/ftxui.hpp
-  include/ftxui/component/animation.hpp
-  include/ftxui/component/app.hpp
-  include/ftxui/component/captured_mouse.hpp
-  include/ftxui/component/component.hpp
-  include/ftxui/component/component_base.hpp
-  include/ftxui/component/component_options.hpp
-  include/ftxui/component/event.hpp
-  include/ftxui/component/loop.hpp
-  include/ftxui/component/mouse.hpp
-  include/ftxui/component/receiver.hpp
-  include/ftxui/component/screen_interactive.hpp
-  include/ftxui/component/task.hpp
-  include/ftxui/util/export.hpp
-  src/ftxui/component/animation.cpp
-  src/ftxui/component/button.cpp
-  src/ftxui/component/catch_event.cpp
-  src/ftxui/component/checkbox.cpp
-  src/ftxui/component/collapsible.cpp
-  src/ftxui/component/component.cpp
-  src/ftxui/component/component_options.cpp
-  src/ftxui/component/container.cpp
-  src/ftxui/component/dropdown.cpp
-  src/ftxui/component/event.cpp
-  src/ftxui/component/hoverable.cpp
-  src/ftxui/component/input.cpp
-  src/ftxui/component/maybe.cpp
-  src/ftxui/component/menu.cpp
-  src/ftxui/component/modal.cpp
-  src/ftxui/component/radiobox.cpp
-  src/ftxui/component/renderer.cpp
-  src/ftxui/component/resizable_split.cpp
-  src/ftxui/component/app.cpp
-  src/ftxui/component/slider.cpp
-  src/ftxui/component/task.cpp
-  src/ftxui/component/task_internal.hpp
-  src/ftxui/component/task_queue.cpp
-  src/ftxui/component/task_queue.hpp
-  src/ftxui/component/task_runner.cpp
-  src/ftxui/component/task_runner.hpp
-  src/ftxui/component/terminal_input_parser.cpp
-  src/ftxui/component/terminal_input_parser.hpp
-  src/ftxui/component/util.cpp
-  src/ftxui/component/window.cpp
+  include/ftxui-kitty/ftxui.hpp
+  include/ftxui-kitty/component/animation.hpp
+  include/ftxui-kitty/component/app.hpp
+  include/ftxui-kitty/component/captured_mouse.hpp
+  include/ftxui-kitty/component/component.hpp
+  include/ftxui-kitty/component/component_base.hpp
+  include/ftxui-kitty/component/component_options.hpp
+  include/ftxui-kitty/component/event.hpp
+  include/ftxui-kitty/component/loop.hpp
+  include/ftxui-kitty/component/mouse.hpp
+  include/ftxui-kitty/component/receiver.hpp
+  include/ftxui-kitty/component/screen_interactive.hpp
+  include/ftxui-kitty/component/task.hpp
+  include/ftxui-kitty/util/export.hpp
+  src/ftxui-kitty/component/animation.cpp
+  src/ftxui-kitty/component/button.cpp
+  src/ftxui-kitty/component/catch_event.cpp
+  src/ftxui-kitty/component/checkbox.cpp
+  src/ftxui-kitty/component/collapsible.cpp
+  src/ftxui-kitty/component/component.cpp
+  src/ftxui-kitty/component/component_options.cpp
+  src/ftxui-kitty/component/container.cpp
+  src/ftxui-kitty/component/dropdown.cpp
+  src/ftxui-kitty/component/event.cpp
+  src/ftxui-kitty/component/hoverable.cpp
+  src/ftxui-kitty/component/input.cpp
+  src/ftxui-kitty/component/maybe.cpp
+  src/ftxui-kitty/component/menu.cpp
+  src/ftxui-kitty/component/modal.cpp
+  src/ftxui-kitty/component/radiobox.cpp
+  src/ftxui-kitty/component/renderer.cpp
+  src/ftxui-kitty/component/resizable_split.cpp
+  src/ftxui-kitty/component/app.cpp
+  src/ftxui-kitty/component/slider.cpp
+  src/ftxui-kitty/component/task.cpp
+  src/ftxui-kitty/component/task_internal.hpp
+  src/ftxui-kitty/component/task_queue.cpp
+  src/ftxui-kitty/component/task_queue.hpp
+  src/ftxui-kitty/component/task_runner.cpp
+  src/ftxui-kitty/component/task_runner.hpp
+  src/ftxui-kitty/component/terminal_input_parser.cpp
+  src/ftxui-kitty/component/terminal_input_parser.hpp
+  src/ftxui-kitty/component/util.cpp
+  src/ftxui-kitty/component/window.cpp
 )
 
 target_link_libraries(dom PUBLIC screen)
 target_link_libraries(component PUBLIC dom)
 
-add_library(ftxui INTERFACE)
-target_link_libraries(ftxui INTERFACE component)
-add_library(ftxui::ftxui ALIAS ftxui)
+add_library(ftxui-kitty INTERFACE)
+target_link_libraries(ftxui-kitty INTERFACE component)
+add_library(ftxui-kitty::ftxui-kitty ALIAS ftxui-kitty)
 
 include(cmake/ftxui_set_options.cmake)
 ftxui_set_options(screen)
@@ -191,6 +193,7 @@ include(cmake/ftxui_export.cmake)
 include(cmake/ftxui_install.cmake)
 include(cmake/ftxui_package.cmake)
 include(cmake/ftxui_modules.cmake)
+include(cmake/ftxui_terminal.cmake)
 
 add_subdirectory(examples)
 add_subdirectory(doc)

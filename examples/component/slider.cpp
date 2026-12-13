@@ -1,6 +1,6 @@
-#include "ftxui/component/app.hpp"             // for App
-#include "ftxui/component/captured_mouse.hpp"  // for ftxui
-#include "ftxui/component/component.hpp"       // for Slider
+#include "ftxui-kitty/component/app.hpp"             // for App
+#include "ftxui-kitty/component/captured_mouse.hpp"  // for ftxui
+#include "ftxui-kitty/component/component.hpp"       // for Slider
 
 using namespace ftxui;
 

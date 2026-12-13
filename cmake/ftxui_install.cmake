@@ -9,15 +9,15 @@ include(CMakePackageConfigHelpers)
 # Install the library and its public headers into the standard subdirectories
 # ------------------------------------------------------------------------------
 install(
-  TARGETS screen dom component ftxui
-  EXPORT ftxui-targets
+  TARGETS screen dom component ftxui-kitty
+  EXPORT ftxui-kitty-targets
   ARCHIVE DESTINATION "${CMAKE_INSTALL_LIBDIR}"
   LIBRARY DESTINATION "${CMAKE_INSTALL_LIBDIR}"
   RUNTIME DESTINATION "${CMAKE_INSTALL_BINDIR}"
   )
 
 install(
-  DIRECTORY include/ftxui
+  DIRECTORY include/ftxui-kitty
   DESTINATION "${CMAKE_INSTALL_INCLUDEDIR}"
   )
 
@@ -25,9 +25,9 @@ install(
 # Install the exported cmake targets for use in other CMake projects.
 # ------------------------------------------------------------------------------
 install(
-  EXPORT ftxui-targets
-  NAMESPACE ftxui::
-  DESTINATION "${CMAKE_INSTALL_LIBDIR}/cmake/ftxui"
+  EXPORT ftxui-kitty-targets
+  NAMESPACE ftxui-kitty::
+  DESTINATION "${CMAKE_INSTALL_LIBDIR}/cmake/ftxui-kitty"
   )
 
 # ------------------------------------------------------------------------------
@@ -35,29 +35,29 @@ install(
 # needed to support users of find_package()
 # ------------------------------------------------------------------------------
 configure_package_config_file(
-  "${CMAKE_CURRENT_SOURCE_DIR}/cmake/ftxui-config.cmake.in"
-  "${CMAKE_CURRENT_BINARY_DIR}/cmake/ftxui-config.cmake"
-  INSTALL_DESTINATION "${CMAKE_INSTALL_LIBDIR}/ftxui/cmake"
+  "${CMAKE_CURRENT_SOURCE_DIR}/cmake/ftxui-kitty-config.cmake.in"
+  "${CMAKE_CURRENT_BINARY_DIR}/cmake/ftxui-kitty-config.cmake"
+  INSTALL_DESTINATION "${CMAKE_INSTALL_LIBDIR}/ftxui-kitty/cmake"
   PATH_VARS CMAKE_INSTALL_INCLUDEDIR
   )
 write_basic_package_version_file(
-  "${CMAKE_CURRENT_BINARY_DIR}/cmake/ftxui-config-version.cmake"
+  "${CMAKE_CURRENT_BINARY_DIR}/cmake/ftxui-kitty-config-version.cmake"
   VERSION ${PACKAGE_VERSION}
   COMPATIBILITY SameMajorVersion
   )
 install(
   FILES
-  "${CMAKE_CURRENT_BINARY_DIR}/cmake/ftxui-config.cmake"
-  "${CMAKE_CURRENT_BINARY_DIR}/cmake/ftxui-config-version.cmake"
-  DESTINATION "${CMAKE_INSTALL_LIBDIR}/cmake/ftxui"
+  "${CMAKE_CURRENT_BINARY_DIR}/cmake/ftxui-kitty-config.cmake"
+  "${CMAKE_CURRENT_BINARY_DIR}/cmake/ftxui-kitty-config-version.cmake"
+  DESTINATION "${CMAKE_INSTALL_LIBDIR}/cmake/ftxui-kitty"
   )
 
 # ------------------------------------------------------------------------------
 # Create and install pkg-config file for easy use of library in build systems
 # other than CMake:
 # ------------------------------------------------------------------------------
-configure_file(ftxui.pc.in ${CMAKE_CURRENT_BINARY_DIR}/ftxui.pc @ONLY)
+configure_file(ftxui-kitty.pc.in ${CMAKE_CURRENT_BINARY_DIR}/ftxui-kitty.pc @ONLY)
 install(
-  FILES "${CMAKE_CURRENT_BINARY_DIR}/ftxui.pc"
+  FILES "${CMAKE_CURRENT_BINARY_DIR}/ftxui-kitty.pc"
   DESTINATION "${CMAKE_INSTALL_LIBDIR}/pkgconfig"
   )

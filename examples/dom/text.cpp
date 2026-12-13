@@ -5,8 +5,8 @@
 #include <memory>    // for shared_ptr
 #include <string>    // for string, operator+
 
-#include "ftxui/dom/elements.hpp"   // for text, Element, border, center
-#include "ftxui/screen/screen.hpp"  // for Screen
+#include "ftxui-kitty/dom/elements.hpp"   // for text, Element, border, center
+#include "ftxui-kitty/screen/screen.hpp"  // for Screen
 
 int main() {
   using namespace ftxui;

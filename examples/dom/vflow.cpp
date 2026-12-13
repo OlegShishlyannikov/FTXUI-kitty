@@ -2,12 +2,12 @@
 // Use of this source code is governed by the MIT license that can be found in
 // the LICENSE file.
 #include <stdio.h>                 // for getchar
-#include <ftxui/dom/elements.hpp>  // for operator|, Element, size, text, hcenter, Fit, vflow, window, EQUAL, bold, border, dim, HEIGHT, WIDTH
-#include <ftxui/screen/screen.hpp>  // for Full, Screen
+#include <ftxui-kitty/dom/elements.hpp>  // for operator|, Element, size, text, hcenter, Fit, vflow, window, EQUAL, bold, border, dim, HEIGHT, WIDTH
+#include <ftxui-kitty/screen/screen.hpp>  // for Full, Screen
 #include <string>  // for allocator, char_traits, operator+, to_string, string
 
-#include "ftxui/dom/node.hpp"      // for Render
-#include "ftxui/screen/color.hpp"  // for ftxui
+#include "ftxui-kitty/dom/node.hpp"      // for Render
+#include "ftxui-kitty/screen/color.hpp"  // for ftxui
 
 int main() {
   using namespace ftxui;

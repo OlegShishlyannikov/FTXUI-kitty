@@ -3,16 +3,16 @@
 // the LICENSE file.
 #include <stdlib.h>                   // for EXIT_SUCCESS
 #include <chrono>                     // for milliseconds
-#include <ftxui/component/event.hpp>  // for Event
-#include <ftxui/component/mouse.hpp>  // for ftxui
-#include <ftxui/dom/elements.hpp>  // for text, separator, Element, operator|, vbox, border
+#include <ftxui-kitty/component/event.hpp>  // for Event
+#include <ftxui-kitty/component/mouse.hpp>  // for ftxui
+#include <ftxui-kitty/dom/elements.hpp>  // for text, separator, Element, operator|, vbox, border
 #include <memory>                  // for allocator, shared_ptr
 #include <string>                  // for operator+, to_string
 #include <thread>                  // for sleep_for
 
-#include "ftxui/component/app.hpp"        // for App
-#include "ftxui/component/component.hpp"  // for CatchEvent, Renderer, operator|=
-#include "ftxui/component/loop.hpp"       // for Loop
+#include "ftxui-kitty/component/app.hpp"        // for App
+#include "ftxui-kitty/component/component.hpp"  // for CatchEvent, Renderer, operator|=
+#include "ftxui-kitty/component/loop.hpp"       // for Loop
 
 int main() {
   using namespace ftxui;

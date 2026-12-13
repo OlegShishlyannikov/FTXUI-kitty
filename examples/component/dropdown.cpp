@@ -4,9 +4,9 @@
 #include <string>  // for basic_string, string, allocator
 #include <vector>  // for vector
 
-#include "ftxui/component/app.hpp"             // for App
-#include "ftxui/component/captured_mouse.hpp"  // for ftxui
-#include "ftxui/component/component.hpp"  // for Dropdown, Horizontal, Vertical
+#include "ftxui-kitty/component/app.hpp"             // for App
+#include "ftxui-kitty/component/captured_mouse.hpp"  // for ftxui
+#include "ftxui-kitty/component/component.hpp"  // for Dropdown, Horizontal, Vertical
 
 int main() {
   using namespace ftxui;

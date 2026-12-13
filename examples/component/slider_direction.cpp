@@ -3,16 +3,16 @@
 // the LICENSE file.
 #include <array>                                  // for array
 #include <cmath>                                  // for sin
-#include <ftxui/component/component_base.hpp>     // for ComponentBase
-#include <ftxui/component/component_options.hpp>  // for SliderOption
-#include <ftxui/dom/direction.hpp>  // for Direction, Direction::Up
-#include <ftxui/dom/elements.hpp>   // for size, GREATER_THAN, HEIGHT
-#include <ftxui/util/ref.hpp>       // for ConstRef, Ref
+#include <ftxui-kitty/component/component_base.hpp>     // for ComponentBase
+#include <ftxui-kitty/component/component_options.hpp>  // for SliderOption
+#include <ftxui-kitty/dom/direction.hpp>  // for Direction, Direction::Up
+#include <ftxui-kitty/dom/elements.hpp>   // for size, GREATER_THAN, HEIGHT
+#include <ftxui-kitty/util/ref.hpp>       // for ConstRef, Ref
 #include <memory>                   // for shared_ptr, __shared_ptr_access
 
-#include "ftxui/component/app.hpp"             // for App
-#include "ftxui/component/captured_mouse.hpp"  // for ftxui
-#include "ftxui/component/component.hpp"  // for Horizontal, Slider, operator|=
+#include "ftxui-kitty/component/app.hpp"             // for App
+#include "ftxui-kitty/component/captured_mouse.hpp"  // for ftxui
+#include "ftxui-kitty/component/component.hpp"  // for Horizontal, Slider, operator|=
 
 using namespace ftxui;
 

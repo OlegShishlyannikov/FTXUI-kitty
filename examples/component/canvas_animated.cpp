@@ -2,20 +2,20 @@
 // Use of this source code is governed by the MIT license that can be found in
 // the LICENSED file.
 #include <cmath>                   // for sin, cos
-#include <ftxui/dom/elements.hpp>  // for canvas, Element, separator, hbox, operator|, border
-#include <ftxui/screen/screen.hpp>  // for Cell
+#include <ftxui-kitty/dom/elements.hpp>  // for canvas, Element, separator, hbox, operator|, border
+#include <ftxui-kitty/screen/screen.hpp>  // for Cell
 #include <memory>   // for allocator, shared_ptr, __shared_ptr_access
 #include <string>   // for string, basic_string
 #include <utility>  // for move
 #include <vector>   // for vector, __alloc_traits<>::value_type
 
-#include "ftxui/component/app.hpp"  // for App
-#include "ftxui/component/component.hpp"  // for Renderer, CatchEvent, Horizontal, Menu, Tab
-#include "ftxui/component/component_base.hpp"  // for ComponentBase
-#include "ftxui/component/event.hpp"           // for Event
-#include "ftxui/component/mouse.hpp"           // for Mouse
-#include "ftxui/dom/canvas.hpp"                // for Canvas
-#include "ftxui/screen/color.hpp"  // for Color, Color::Red, Color::Blue, Color::Green, ftxui
+#include "ftxui-kitty/component/app.hpp"  // for App
+#include "ftxui-kitty/component/component.hpp"  // for Renderer, CatchEvent, Horizontal, Menu, Tab
+#include "ftxui-kitty/component/component_base.hpp"  // for ComponentBase
+#include "ftxui-kitty/component/event.hpp"           // for Event
+#include "ftxui-kitty/component/mouse.hpp"           // for Mouse
+#include "ftxui-kitty/dom/canvas.hpp"                // for Canvas
+#include "ftxui-kitty/screen/color.hpp"  // for Color, Color::Red, Color::Blue, Color::Green, ftxui
 
 int main() {
   using namespace ftxui;

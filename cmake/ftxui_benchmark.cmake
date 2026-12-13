@@ -8,7 +8,7 @@ endif()
 include(cmake/ftxui_find_google_benchmark.cmake)
 
 add_executable(ftxui-benchmark
-  src/ftxui/dom/benchmark_test.cpp
+  src/ftxui-kitty/dom/benchmark_test.cpp
   )
 ftxui_set_options(ftxui-benchmark)
 target_link_libraries(ftxui-benchmark

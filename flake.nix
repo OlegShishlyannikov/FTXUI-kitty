@@ -13,7 +13,7 @@
     {
       packages = rec {
         default = pkgs.stdenv.mkDerivation {
-          name = "ftxui";
+          name = "ftxui-kitty";
           src = ./.;
 
           nativeBuildInputs = [
@@ -53,7 +53,7 @@
           };
         };
 
-        ftxui = default;
+        ftxui-kitty = default;
       };
 
       devShells = {

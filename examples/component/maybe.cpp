@@ -4,12 +4,12 @@
 #include <string>  // for string, allocator, basic_string
 #include <vector>  // for vector
 
-#include "ftxui/component/app.hpp"             // for App
-#include "ftxui/component/captured_mouse.hpp"  // for ftxui
-#include "ftxui/component/component.hpp"  // for operator|, Maybe, Checkbox, Radiobox, Renderer, Vertical
-#include "ftxui/component/component_base.hpp"  // for Component
-#include "ftxui/dom/elements.hpp"  // for Element, border, color, operator|, text
-#include "ftxui/screen/color.hpp"  // for Color, Color::Red
+#include "ftxui-kitty/component/app.hpp"             // for App
+#include "ftxui-kitty/component/captured_mouse.hpp"  // for ftxui
+#include "ftxui-kitty/component/component.hpp"  // for operator|, Maybe, Checkbox, Radiobox, Renderer, Vertical
+#include "ftxui-kitty/component/component_base.hpp"  // for Component
+#include "ftxui-kitty/dom/elements.hpp"  // for Element, border, color, operator|, text
+#include "ftxui-kitty/screen/color.hpp"  // for Color, Color::Red
 
 using namespace ftxui;
 

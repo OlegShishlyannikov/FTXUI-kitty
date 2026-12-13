@@ -8,7 +8,7 @@ set(CMAKE_CXX_COMPILER clang++)
 function(fuzz source)
   set(name "ftxui-${source}")
   add_executable(${name}
-    src/ftxui/component/${source}.cpp
+    src/ftxui-kitty/component/${source}.cpp
   )
   target_include_directories(${name} PRIVATE src)
   target_link_libraries(${name} PRIVATE component)

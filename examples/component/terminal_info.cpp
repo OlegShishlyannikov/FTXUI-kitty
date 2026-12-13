@@ -8,12 +8,12 @@
 #include <utility>  // for move
 #include <vector>   // for vector
 
-#include "ftxui/component/app.hpp"  // for App
-#include "ftxui/component/component.hpp"  // for Renderer, Button, Vertical, Checkbox, Radiobox
-#include "ftxui/component/component_base.hpp"  // for ComponentBase
-#include "ftxui/dom/elements.hpp"  // for operator|, Element, text, vbox, border, window, separator, hbox
-#include "ftxui/screen/color.hpp"     // for Color
-#include "ftxui/screen/terminal.hpp"  // for Quirks, GetQuirks, SetQuirks
+#include "ftxui-kitty/component/app.hpp"  // for App
+#include "ftxui-kitty/component/component.hpp"  // for Renderer, Button, Vertical, Checkbox, Radiobox
+#include "ftxui-kitty/component/component_base.hpp"  // for ComponentBase
+#include "ftxui-kitty/dom/elements.hpp"  // for operator|, Element, text, vbox, border, window, separator, hbox
+#include "ftxui-kitty/screen/color.hpp"     // for Color
+#include "ftxui-kitty/screen/terminal.hpp"  // for Quirks, GetQuirks, SetQuirks
 
 int main() {
   using namespace ftxui;

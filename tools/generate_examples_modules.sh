@@ -12,9 +12,9 @@ cp -r ./examples ./examples_modules
 for file in ./examples_modules/**/*.cpp; do
   echo "Generating $file"
 
-  sed -i '/#include "ftxui/d' "$file"
-  sed -i '/#include <ftxui/d' "$file"
-  sed -i '1i#include <algorithm>\n#include <typeinfo>\n#include <ftxui/component/component.hpp>\n#include <ftxui/dom/elements.hpp>' "$file"
+  sed -i '/#include "ftxui-kitty/d' "$file"
+  sed -i '/#include <ftxui-kitty/d' "$file"
+  sed -i '1i#include <algorithm>\n#include <typeinfo>\n#include <ftxui-kitty/component/component.hpp>\n#include <ftxui-kitty/dom/elements.hpp>' "$file"
   last_include=$(grep -n '#include <' "$file" | tail -n 1 | cut -d: -f1)
   if [ -z "$last_include" ]; then
     sed -i '1i\import ftxui.component;\nimport ftxui.dom;\nimport ftxui.screen;\nimport ftxui.util;\n' "$file"

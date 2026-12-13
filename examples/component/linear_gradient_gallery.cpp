@@ -1,16 +1,16 @@
 // Copyright 2023 Arthur Sonzogni. All rights reserved.
 // Use of this source code is governed by the MIT license that can be found in
 // the LICENSE file.
-#include <ftxui/component/component_base.hpp>  // for ComponentBase, Component
-#include <ftxui/dom/elements.hpp>  // for operator|, Element, flex, bgcolor, text, vbox, center
-#include <ftxui/dom/linear_gradient.hpp>  // for LinearGradient
-#include <ftxui/screen/color.hpp>         // for Color, Color::Blue, Color::Red
+#include <ftxui-kitty/component/component_base.hpp>  // for ComponentBase, Component
+#include <ftxui-kitty/dom/elements.hpp>  // for operator|, Element, flex, bgcolor, text, vbox, center
+#include <ftxui-kitty/dom/linear_gradient.hpp>  // for LinearGradient
+#include <ftxui-kitty/screen/color.hpp>         // for Color, Color::Blue, Color::Red
 #include <memory>                         // for __shared_ptr_access, shared_ptr
 #include <string>  // for allocator, operator+, char_traits, string, to_string
 
-#include "ftxui/component/app.hpp"             // for App
-#include "ftxui/component/captured_mouse.hpp"  // for ftxui
-#include "ftxui/component/component.hpp"       // for Slider, Renderer, Vertical
+#include "ftxui-kitty/component/app.hpp"             // for App
+#include "ftxui-kitty/component/captured_mouse.hpp"  // for ftxui
+#include "ftxui-kitty/component/component.hpp"       // for Slider, Renderer, Vertical
 
 int main() {
   using namespace ftxui;

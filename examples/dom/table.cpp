@@ -1,15 +1,15 @@
 // Copyright 2020 Arthur Sonzogni. All rights reserved.
 // Use of this source code is governed by the MIT license that can be found in
 // the LICENSE file.
-#include <ftxui/dom/elements.hpp>  // for color, Fit, LIGHT, align_right, bold, DOUBLE
-#include <ftxui/dom/table.hpp>      // for Table, TableSelection
-#include <ftxui/screen/screen.hpp>  // for Screen
+#include <ftxui-kitty/dom/elements.hpp>  // for color, Fit, LIGHT, align_right, bold, DOUBLE
+#include <ftxui-kitty/dom/table.hpp>      // for Table, TableSelection
+#include <ftxui-kitty/screen/screen.hpp>  // for Screen
 #include <iostream>                 // for endl, cout, ostream
 #include <string>                   // for basic_string, allocator, string
 #include <vector>                   // for vector
 
-#include "ftxui/dom/node.hpp"  // for Render
-#include "ftxui/screen/color.hpp"  // for Color, Color::Blue, Color::Cyan, Color::White, ftxui
+#include "ftxui-kitty/dom/node.hpp"  // for Render
+#include "ftxui-kitty/screen/color.hpp"  // for Color, Color::Blue, Color::Cyan, Color::White, ftxui
 
 int main() {
   using namespace ftxui;

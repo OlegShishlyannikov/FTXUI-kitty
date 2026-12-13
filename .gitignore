@@ -19,7 +19,7 @@ out/
 !codecov.yml
 !flake.lock
 !flake.nix
-!ftxui.pc.in
+!ftxui-kitty.pc.in
 !iwyu.imp
 !WORKSPACE.bazel
 !BUILD.bazel
@@ -71,14 +71,15 @@ out/
 !examples/meson.build
 
 # include directory:
-!include/ftxui/**/*.hpp
-!include/ftxui/**/*.cpp
+!include/ftxui-kitty/**/*.hpp
+!include/ftxui-kitty/**/*.cpp
 
 # src directory:
-!src/ftxui/*.cppm
-!src/ftxui/**/*.hpp
-!src/ftxui/**/*.cpp
-!src/ftxui/**/*.cppm
+!src/ftxui-kitty/*.cppm
+!src/ftxui-kitty/**/*.hpp
+!src/ftxui-kitty/**/*.cpp
+!src/ftxui-kitty/**/*.cppm
+!src/ftxui-kitty/**/meson.build
 
 # subprojects directory (meson wraps only, not downloaded sources):
 /subprojects/*

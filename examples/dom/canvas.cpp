@@ -3,13 +3,13 @@
 // the LICENSE file.
 #include <stdio.h>                 // for getchar
 #include <cmath>                   // for cos
-#include <ftxui/dom/elements.hpp>  // for Fit, canvas, operator|, border, Element
-#include <ftxui/screen/screen.hpp>  // for Cell, Screen
+#include <ftxui-kitty/dom/elements.hpp>  // for Fit, canvas, operator|, border, Element
+#include <ftxui-kitty/screen/screen.hpp>  // for Cell, Screen
 #include <vector>                   // for vector, allocator
 
-#include "ftxui/dom/canvas.hpp"  // for Canvas
-#include "ftxui/dom/node.hpp"    // for Render
-#include "ftxui/screen/color.hpp"  // for Color, Color::Red, Color::Blue, Color::Green, ftxui
+#include "ftxui-kitty/dom/canvas.hpp"  // for Canvas
+#include "ftxui-kitty/dom/node.hpp"    // for Render
+#include "ftxui-kitty/screen/color.hpp"  // for Color, Color::Red, Color::Blue, Color::Green, ftxui
 
 int main() {
   using namespace ftxui;

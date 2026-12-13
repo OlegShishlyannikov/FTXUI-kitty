@@ -2,47 +2,47 @@ if (NOT FTXUI_BUILD_MODULES)
   return()
 endif()
 
-add_library(ftxui-modules)
+add_library(ftxui-kitty-modules)
 
-target_sources(ftxui-modules
+target_sources(ftxui-kitty-modules
   PUBLIC FILE_SET CXX_MODULES FILES
-  src/ftxui/ftxui.cppm
-  src/ftxui/component.cppm
-  src/ftxui/dom.cppm
-  src/ftxui/screen.cppm
-  src/ftxui/util.cppm
+  src/ftxui-kitty/ftxui.cppm
+  src/ftxui-kitty/component.cppm
+  src/ftxui-kitty/dom.cppm
+  src/ftxui-kitty/screen.cppm
+  src/ftxui-kitty/util.cppm
   )
 
-target_link_libraries(ftxui-modules
+target_link_libraries(ftxui-kitty-modules
   PUBLIC
-  ftxui::screen
-  ftxui::dom
-  ftxui::component
+  ftxui-kitty::screen
+  ftxui-kitty::dom
+  ftxui-kitty::component
   )
 
-target_compile_features(ftxui-modules PUBLIC cxx_std_20)
+target_compile_features(ftxui-kitty-modules PUBLIC cxx_std_20)
 # TODO: Explain why this is needed.
 if (CMAKE_COMPILER_IS_GNUCXX)
-  target_compile_options(ftxui-modules PUBLIC -fmodules-ts)
+  target_compile_options(ftxui-kitty-modules PUBLIC -fmodules-ts)
 endif ()
 
-add_library(ftxui::modules ALIAS ftxui-modules)
+add_library(ftxui-kitty::modules ALIAS ftxui-kitty-modules)
 
 if(FTXUI_ENABLE_INSTALL)
 
   include(GNUInstallDirs)
 
-  install(TARGETS ftxui-modules
-    EXPORT ftxui-targets
+  install(TARGETS ftxui-kitty-modules
+    EXPORT ftxui-kitty-targets
     FILE_SET CXX_MODULES
-    DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}/ftxui
+    DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}/ftxui-kitty
     FILE_SET HEADERS
-    DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}/ftxui
+    DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}/ftxui-kitty
     INCLUDES
-    DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}/ftxui
+    DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}/ftxui-kitty
     )
-  install(EXPORT ftxui-targets
-    DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/ftxui
-    CXX_MODULES_DIRECTORY ${CMAKE_INSTALL_LIBDIR}/cmake/ftxui
+  install(EXPORT ftxui-kitty-targets
+    DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/ftxui-kitty
+    CXX_MODULES_DIRECTORY ${CMAKE_INSTALL_LIBDIR}/cmake/ftxui-kitty
     )
 endif()

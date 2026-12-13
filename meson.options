@@ -1,2 +1,3 @@
 option('examples', type: 'boolean', value: false, description: 'Build example applications')
+option('terminal', type: 'boolean', value: false, description: 'Build the embedded terminal component (requires libvterm)')
 option('tests', type: 'boolean', value: false, description: 'Build and run tests')

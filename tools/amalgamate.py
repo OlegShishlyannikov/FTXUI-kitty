@@ -15,7 +15,7 @@ SEARCH_PATHS = [ROOT / "include", ROOT / "src"]
 SRC_DIR = ROOT / "src"
 
 # Regex (Stricter: Must be at start of line)
-FTXUI_INCLUDE_RE = re.compile(r'^\s*#include\s+[<"]ftxui/(.*)[>"]', re.MULTILINE)
+FTXUI_INCLUDE_RE = re.compile(r'^\s*#include\s+[<"]ftxui-kitty/(.*)[>"]', re.MULTILINE)
 SYSTEM_INCLUDE_RE = re.compile(r'^\s*#include\s+<([^>]+)>', re.MULTILINE)
 GUARD_IFNDEF_RE = re.compile(r'^\s*#\s*ifndef\s+(FTXUI_\w+)\s*$', re.MULTILINE)
 GUARD_DEFINE_RE = re.compile(r'^\s*#\s*define\s+(FTXUI_\w+)\s*$', re.MULTILINE)
@@ -201,7 +201,7 @@ class Amalgamator:
 
             m = FTXUI_INCLUDE_RE.match(line)
             if m:
-                inc = "ftxui/" + m.group(1)
+                inc = "ftxui-kitty/" + m.group(1)
                 content.append(self.resolve_header(inc))
                 continue
 
@@ -272,7 +272,7 @@ class Amalgamator:
 
     def run(self):
         print("Inlining headers...")
-        header_raw = self.resolve_header("ftxui/ftxui.hpp")
+        header_raw = self.resolve_header("ftxui-kitty/ftxui.hpp")
         
         print("Processing source files...")
         cpp_files = []
@@ -283,7 +283,7 @@ class Amalgamator:
         
         source_blocks = []
         for path in sorted(cpp_files):
-            rel_path = path.relative_to(SRC_DIR / "ftxui")
+            rel_path = path.relative_to(SRC_DIR / "ftxui-kitty")
             lines = path.read_text(encoding='utf-8').splitlines(keepends=True)
             lines = self.strip_license(lines)
             
@@ -306,7 +306,7 @@ class Amalgamator:
 
                 m = FTXUI_INCLUDE_RE.match(line)
                 if m:
-                    inc = "ftxui/" + m.group(1)
+                    inc = "ftxui-kitty/" + m.group(1)
                     if not (ROOT / "include" / inc).exists():
                         block.append(self.resolve_header(inc))
                     continue

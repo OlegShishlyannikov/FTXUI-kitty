@@ -1,12 +1,12 @@
 // Copyright 2020 Arthur Sonzogni. All rights reserved.
 // Use of this source code is governed by the MIT license that can be found in
 // the LICENSE file.
-#include <ftxui/component/captured_mouse.hpp>  // for ftxui
+#include <ftxui-kitty/component/captured_mouse.hpp>  // for ftxui
 #include <string>  // for allocator, operator+, char_traits, string
 
-#include "ftxui/component/app.hpp"        // for App, Component
-#include "ftxui/component/component.hpp"  // for Renderer, Vertical
-#include "ftxui/dom/elements.hpp"  // for text, Decorator, focus, focusCursorBar, focusCursorBarBlinking, focusCursorBlock, focusCursorBlockBlinking, focusCursorUnderline, focusCursorUnderlineBlinking, hbox, Element
+#include "ftxui-kitty/component/app.hpp"        // for App, Component
+#include "ftxui-kitty/component/component.hpp"  // for Renderer, Vertical
+#include "ftxui-kitty/dom/elements.hpp"  // for text, Decorator, focus, focusCursorBar, focusCursorBarBlinking, focusCursorBlock, focusCursorBlockBlinking, focusCursorUnderline, focusCursorUnderlineBlinking, hbox, Element
 
 using namespace ftxui;
 

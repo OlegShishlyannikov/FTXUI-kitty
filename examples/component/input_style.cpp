@@ -1,17 +1,17 @@
 // Copyright 2020 Arthur Sonzogni. All rights reserved.
 // Use of this source code is governed by the MIT license that can be found in
 // the LICENSE file.
-#include <ftxui/dom/linear_gradient.hpp>  // for LinearGradient
-#include <ftxui/screen/color.hpp>  // for Color, Color::White, Color::Red, Color::Blue, Color::Black, Color::GrayDark, ftxui
+#include <ftxui-kitty/dom/linear_gradient.hpp>  // for LinearGradient
+#include <ftxui-kitty/screen/color.hpp>  // for Color, Color::White, Color::Red, Color::Blue, Color::Black, Color::GrayDark, ftxui
 #include <functional>              // for function
 #include <string>                  // for allocator, string
 #include <utility>                 // for move
 
-#include "ftxui/component/app.hpp"  // for App
-#include "ftxui/component/component.hpp"  // for Input, Horizontal, Vertical, operator|
-#include "ftxui/component/component_base.hpp"     // for Component
-#include "ftxui/component/component_options.hpp"  // for InputState, InputOption
-#include "ftxui/dom/elements.hpp"  // for operator|=, Element, bgcolor, operator|, separatorEmpty, color, borderEmpty, separator, text, center, dim, hbox, vbox, border, borderDouble, borderRounded
+#include "ftxui-kitty/component/app.hpp"  // for App
+#include "ftxui-kitty/component/component.hpp"  // for Input, Horizontal, Vertical, operator|
+#include "ftxui-kitty/component/component_base.hpp"     // for Component
+#include "ftxui-kitty/component/component_options.hpp"  // for InputState, InputOption
+#include "ftxui-kitty/dom/elements.hpp"  // for operator|=, Element, bgcolor, operator|, separatorEmpty, color, borderEmpty, separator, text, center, dim, hbox, vbox, border, borderDouble, borderRounded
 
 int main() {
   using namespace ftxui;
